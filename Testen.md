@@ -1,7 +1,7 @@
 # Testfase 
 
 ## Toegankelijkheids testen
-Binnen de toegankelijkheids test heb ik testen gedaan zoals de lighthouse audit, keyboard test, screenreader test en headings/landmarks test.
+Binnen de toegankelijkheids test heb ik testen gedaan zoals de lighthouse audit, keyboard test, screenreader test en headings/landmarks test op de website dat ik maak voor Buurtcampus Oost.
 
 ### Lighthouse audit
 #### Score Lighthouse
@@ -9,9 +9,20 @@ De lighthouse score van mijn website was maar 79%, er kunnen genoeg veranderinge
 
 <img src="https://user-images.githubusercontent.com/112855878/199502266-c5be6e12-015e-4708-a63d-9c9cb0f37b02.png" width="40%">
 
+#### Passed audits
+
+_Dit zijn de audits wat Lighthouse goed vond van mijn website:_
+
+<img src="https://user-images.githubusercontent.com/112855878/199512722-cb7334f2-c9d1-4b00-add5-4e9ad75cab19.png" width="50%">
+
+#### Problemen
+_Dit zijn de problemen die Lighthouse automatisch vond naast de handmatige testen:_
+
+<img src="https://user-images.githubusercontent.com/112855878/199513613-923af666-c5eb-4f88-a18e-33c573d85025.png" width="50%">
 
 ### Keyboard test
 ### Screenreader en interactive elements test
 ### Headings en landmarks test
 
 ## Conclusie
+Ik heb naar de problemen gekeken van de Lighthouse audit, keyboard test, screenreader/interactive elements test en headings/landmarks test en de problemen hiervan opgelost. 
