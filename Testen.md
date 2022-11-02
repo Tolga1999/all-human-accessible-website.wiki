@@ -20,11 +20,11 @@ Er waren 2 automatische problemen gevonden door Lighthouse:
 * Geen `alt=""` bij sommige foto's
 * Slechte contrast binnen de kleurenpallet
 
+Ik heb de problemen opgelost door een `alt="plant-naam"` toe te voegen aan de foto's en een meer donkere groen te gebruiken als kleur voor een beter contrast binnen mijn website.
+
 _Hieronder een foto van de problemen:_
 
 <img src="https://user-images.githubusercontent.com/112855878/199513613-923af666-c5eb-4f88-a18e-33c573d85025.png" width="50%">
-
-Ik heb de problemen opgelost door een `alt="plant-naam"` toe te voegen aan de foto's en een meer donkere groen te gebruiken als kleur voor een beter contrast binnen mijn website.
 
 ### Keyboard test
 ### Screenreader en interactive elements test
