@@ -11,4 +11,4 @@ Ik heb ervoor gekozen om verder te werken aan mijn user story van sprint 2, dit 
 
 _hieronder de huidige storyboard na het gesprek:_
 
-<img src="https://user-images.githubusercontent.com/112855878/199507182-ff7ecd33-0cea-44cf-b6bf-b5b511cc896c.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/199507182-ff7ecd33-0cea-44cf-b6bf-b5b511cc896c.png" width="75%">
