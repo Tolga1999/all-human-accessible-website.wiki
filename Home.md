@@ -1,9 +1,9 @@
-* :mag_right: [Analyseren](https://github.com/Tolga1999/the-client-case/wiki/Analyseren)
+* :mag_right: [Analyseren](https://github.com/Tolga1999/all-human-accessible-website/wiki/Analyseren)
 
-* :clipboard: [Ontwerpen](https://github.com/Tolga1999/the-client-case/wiki/Ontwerpen)
+* :clipboard: [Ontwerpen](https://github.com/Tolga1999/all-human-accessible-website/wiki/Ontwerpen)
 
-* :wrench: [Bouwen](https://github.com/Tolga1999/the-client-case/wiki/Bouwen)
+* :wrench: [Bouwen](https://github.com/Tolga1999/all-human-accessible-website/wiki/Bouwen)
 
-* :gem: [Integreren](https://github.com/Tolga1999/the-client-case/wiki/Integreren)
+* :gem: [Integreren](https://github.com/Tolga1999/all-human-accessible-website/wiki/Integreren)
 
-* :interrobang: [Testen](https://github.com/Tolga1999/the-client-case/wiki/Testen)
+* :interrobang: [Testen](https://github.com/Tolga1999/all-human-accessible-website/wiki/Testen)
