@@ -40,5 +40,7 @@ _Hieronder een foto van de pagina:_
 ### Screenreader en interactive elements test
 ### Headings en landmarks test
 
+## A11Y checklist
+
 ## Conclusie
 Ik heb naar de problemen gekeken van de Lighthouse audit, keyboard test, screenreader/interactive elements test en headings/landmarks test en de problemen hiervan opgelost. 
