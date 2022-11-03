@@ -49,8 +49,14 @@ Ik heb het volgende gedaan (al gedaan) volgens de A111Y checklist:
 * juiste benaming van interactive elementen
 * W3C check
 * Titel toegevoegd voor homepagina
-* landmarks gebruikts
-* 
+* landmark elementen gebruikt
+* outline for keyboard tabs
+* gebruik van `alt=""`
+* gebruik van headings
+* juiste flow van headings
+* gebruik `<a>` voor links
+* gebruik `<button>` voor knoppen
+* gebruik van goede contrasts (in mijn geval AAA voor de contrast optie)
 
 ## Conclusie
-Ik heb naar de problemen gekeken van de Lighthouse audit, keyboard test, screenreader/interactive elements test en headings/landmarks test en de problemen hiervan opgelost. Verder heb ik gekeken naar de A11Y checklist om mijn website te verbeteren.
+Ik heb naar de problemen gekeken van de Lighthouse audit, keyboard test, screenreader/interactive elements test en headings/landmarks test en de problemen hiervan opgelost. Verder heb ik gekeken naar de A11Y checklist om mijn website te verbeteren, dit was een duidelijke checklist die mij veel heeft geholpen.
