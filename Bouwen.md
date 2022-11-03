@@ -1,5 +1,8 @@
 # Bouwfase
 
+## Feedback uitwerken
+
+
 ## Contrast
 Ik heb voor een beter contrast een meer donkere groen gebruikt en ook de oranje uit mijn kleurenpalet verwijderd.
 
