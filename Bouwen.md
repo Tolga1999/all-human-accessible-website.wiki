@@ -52,3 +52,6 @@ _Hieronder de vergelijking:_
 
 <img src="https://user-images.githubusercontent.com/112855878/195705423-e1ff71be-7795-4285-a70e-a31a91db417d.png" width="20%">
 <img src="https://user-images.githubusercontent.com/112855878/199765812-23ba6cb3-748c-4631-a7e3-a8588ed01587.png" width="20.15%">
+
+## Conclusie
+De focus van deze bouwfase was de feedback uitwerken van sprint 2, verder gaan met je user story, werken aan een betere kleurenpalet en (voor mij) een AAA contrast optie toevoegen voor de users die dat fijn vinden. Ik ga de contrast optie toepassen op de volledige website, het is nu tijdelijk alleen op de homepagina (meer om de volledige functie te laten zien).
