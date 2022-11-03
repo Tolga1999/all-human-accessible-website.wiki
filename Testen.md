@@ -38,6 +38,8 @@ _Hieronder een foto van de pagina:_
 
 
 ### Screenreader en interactive elements test
+Ik heb custom controls en elementen interactief gemaakt voor screen readers zoals buttons, verder kan je op een juiste manier door de pagina navigeren.
+
 ### Headings en landmarks test
 
 ## A11Y checklist
