@@ -12,6 +12,13 @@ Ik heb 90% van alle feedback dat ik heb gekregen tot nu toe toegepast aan mijn w
 Verder heb ik nog dingen veranderd zoals het menu op een betere positie plaatsen, kleurenpalet veranderen voor accessibility, AAA contrast optie toevoegen en de locatie info veranderen van form.html naar donated.html en traded.html.
 
 _Hieronder een foto van de AAA contrast optie:_
+
+<img src="https://user-images.githubusercontent.com/112855878/199838276-f2ea54ec-72ae-457d-a999-901cf033fdb2.png" width="20%">
+
+Ik heb gebruik gemaakt van inline CSS, zo heb ik property waardes van classes overschreven binnen JS.
+
+_Voorbeeld hoe ik de background color van de knoppen heb veranderd:_
+
 ``` js
 let buttons = document.querySelectorAll('.ruilenDoneren')
 
@@ -37,15 +44,6 @@ _Hieronder een voorbeeld:_
     let borderTop = document.querySelector('.hoeWerktHet')
     borderTop.classList.add("hoeWerktHetContrast") // dit is een class die toegevoegd wordt aan de class hoeWerktHet, de class bestaat al in css
 ```
-
-
-<img src="https://user-images.githubusercontent.com/112855878/199838276-f2ea54ec-72ae-457d-a999-901cf033fdb2.png" width="20%">
-
-Ik heb gebruik gemaakt van inline CSS, zo heb ik property waardes van classes overschreven binnen JS.
-
-_Voorbeeld hoe ik de background color van de knoppen heb veranderd:_
-
-
 
 ## Contrast
 Ik heb voor een beter contrast een meer donkere groen gebruikt en ook de oranje uit mijn kleurenpalet verwijderd.
