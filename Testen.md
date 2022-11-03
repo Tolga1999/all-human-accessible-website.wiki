@@ -38,7 +38,7 @@ _Hieronder een foto van de pagina:_
 
 
 ### Screenreader en interactive elements test
-Ik heb custom controls en elementen interactief gemaakt voor screen readers zoals buttons, verder kan je op een juiste manier door de pagina navigeren.
+Ik heb custom controls en elementen interactief gemaakt voor screen readers zoals buttons, ik moest voor het menu knop een `aria-label = "menu"` toevoegen (de screenreader kon niet voorlezen dat het een menu knop was). verder kan je op een juiste manier door de pagina navigeren en met een screenreader begrijpen wat de interactieve elementen betekenen.
 
 ### Headings en landmarks test
 
