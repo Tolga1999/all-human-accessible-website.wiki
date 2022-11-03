@@ -44,7 +44,7 @@ Ik heb custom controls en elementen interactief gemaakt voor screen readers zoal
 Ik heb gebruik gemaakt van headings zoals h1, h2 en h3, dit is belangrijk voor screenreaders. Verder maak ik standaard gebruik van landmark elementen zoals: `<main>` en `<section>`. In mijn header zit bijvoorbeeld de logo en naam van de website + een default homepagina link, ik heb verder de `<header>` element een `aria-role = "banner"` gegeven wat heel belangrijk is voor screenreaders (het geeft duidelijkheid). In de main zit alle content van mijn pagina, zoals informatie over de website, pijlers en de knoppen ruilen/doneren. Ik denk dat deze landmark elementen de belangrijkste zijn binnen mijn homepagina om goed te kunnen navigeren.
 
 ## A11Y checklist
-Ik heb het volgende gedaan (al gedaan) volgens de A111Y checklist:
+Ik heb het volgende gedaan (al gedaan) volgens de A11Y checklist:
 
 * juiste benaming van interactive elementen
 * W3C check
