@@ -41,15 +41,16 @@ _Hieronder een foto van de pagina:_
 Ik heb custom controls en elementen interactief gemaakt voor screen readers zoals buttons, ik moest voor het menu knop een `aria-label = "menu"` toevoegen (de screenreader kon niet voorlezen dat het een menu knop was). verder kan je op een juiste manier door de pagina navigeren en met een screenreader begrijpen wat de interactieve elementen betekenen.
 
 ### Headings en landmarks test
-Ik heb gebruik gemaakt van headings zoals h1, h2 en h3, dit is belangrijk voor screenreaders. Verder maak ik standaard gebruik van landmark elementen zoals: `<main>` en `<section>`. In mijn header zit bijvoorbeeld de logo en naam van de website + een default homepagina link, ik heb verder de `<header>` element een `aria-role = "banner"` gegeven wat heel belangrijk is voor screenreaders (het geeft duidelijkheid). In de main zit alle content van mijn pagina, zoals informatie over de website, pijlers en de knoppen ruilen/doneren (ik heb main een `aria-role = "main"` gegeven voor de zekerheid). Ik denk dat deze twee landmark elementen de belangrijkste zijn binnen mijn homepagina om goed te kunnen navigeren.
-
-Verder zijn er landmarks zoals:
-
-* opties
-* hoe het werkt
-* pijlers
+Ik heb gebruik gemaakt van headings zoals h1, h2 en h3, dit is belangrijk voor screenreaders. Verder maak ik standaard gebruik van landmark elementen zoals: `<main>` en `<section>`. In mijn header zit bijvoorbeeld de logo en naam van de website + een default homepagina link, ik heb verder de `<header>` element een `aria-role = "banner"` gegeven wat heel belangrijk is voor screenreaders (het geeft duidelijkheid). In de main zit alle content van mijn pagina, zoals informatie over de website, pijlers en de knoppen ruilen/doneren. Ik denk dat deze landmark elementen de belangrijkste zijn binnen mijn homepagina om goed te kunnen navigeren.
 
 ## A11Y checklist
+Ik heb het volgende gedaan (al gedaan) volgens de A111Y checklist:
+
+* juiste benaming van interactive elementen
+* W3C check
+* Titel toegevoegd voor homepagina
+* landmarks gebruikts
+* 
 
 ## Conclusie
 Ik heb naar de problemen gekeken van de Lighthouse audit, keyboard test, screenreader/interactive elements test en headings/landmarks test en de problemen hiervan opgelost. Verder heb ik gekeken naar de A11Y checklist om mijn website te verbeteren.
