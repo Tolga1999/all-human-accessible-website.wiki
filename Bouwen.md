@@ -1,6 +1,15 @@
 # Bouwfase
 
 ## Feedback uitwerken
+Ik heb 90% van alle feedback dat ik heb gekregen tot nu toe toegepast aan mijn website. Dit zijn de punten dat ik heb veranderd
+
+* Kortere "generated" code bij de donated en traded pages
+* Font toevoegen (van Buurtcampus Oost zelf) voor de logo
+* Pijlers toevoegen op de homepagina (zien waar Buurtcampus Oost voor staat)
+* Welkom text weggehaald
+* Website naam veranderd van "Buurtcampus Oost" naar "Plantswap", dit is wat de opdrachtgever wilde.
+
+Verder heb ik nog dingen veranderd zoals het menu op een betere positie plaatsen, kleurenpalet veranderen voor accessibility, AAA contrast optie toevoegen en de locatie info veranderen van form.html naar donated.html en traded.html
 
 
 ## Contrast
