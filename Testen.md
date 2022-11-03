@@ -27,13 +27,14 @@ _Hieronder een foto van de problemen:_
 <img src="https://user-images.githubusercontent.com/112855878/199513613-923af666-c5eb-4f88-a18e-33c573d85025.png" width="50%">
 
 ### Keyboard test
-Tijdens de keyboard merkte ik dat de flow van mijn index.html pagina niet goed was (zo kon ik niet komen bij veel elementen met tabben). Dit is de reden waarom ik bij de elementen die niet focusable waren maar wel focusable moesten zijn `tabindex = 0` toegevoegd, de pagina heeft dankzij tabindex een veel betere flow. Ik kan nu gemakkelijk bij alle elementen binnen index.html.
+Tijdens de keyboard test merkte ik dat de flow van mijn index.html pagina best goed was. Ik kon bij alle interactieve elementen, zelfs bij mijn custom elementen! Voor het geval dat ik niet bij interactieve elementen kan komen kan ik altijd `tabindex = 0` gebruiken. Ik kan gemakkelijk bij alle interactieve elementen binnen index.html.
 
 Verder heeft de pagina een witte of zwarte outline, zo kan je makkelijk volgen waar je bent tijdens het tabben.
 
 _Hieronder een foto van de pagina:_
 
-<img src="https://user-images.githubusercontent.com/112855878/199832360-dc9e7bf8-5474-41c7-b043-afff7a502fc3.png" width="25%">
+<img src="https://user-images.githubusercontent.com/112855878/199834668-4c798720-0efc-42d7-9281-c29d52b63aeb.png" width="25%">
+
 
 
 ### Screenreader en interactive elements test
