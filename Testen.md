@@ -41,7 +41,7 @@ _Hieronder een foto van de pagina:_
 Ik heb custom controls en elementen interactief gemaakt voor screen readers zoals buttons, ik moest voor het menu knop een `aria-label = "menu"` toevoegen (de screenreader kon niet voorlezen dat het een menu knop was). verder kan je op een juiste manier door de pagina navigeren en met een screenreader begrijpen wat de interactieve elementen betekenen.
 
 ### Headings en landmarks test
-Ik heb gebruik gemaakt van headings zoals h1, h2 en h3, dit is belangrijk voor screenreaders. Verder maak ik standaard gebruik van landmark elementen zoals: `<header>`, `<main>` en `<section>`. In mijn header zit bijvoorbeeld de logo en naam van de website + een default homepagina link. In de main zit alle content van mijn pagina, zoals informatie over de website, pijlers en de knoppen ruilen/doneren. Ik denk dat deze twee landmark de belangrijkste zijn binnen mijn homepagina om goed te kunnen navigeren.
+Ik heb gebruik gemaakt van headings zoals h1, h2 en h3, dit is belangrijk voor screenreaders. Verder maak ik standaard gebruik van landmark elementen zoals: `<header>`, `<main>` en `<section>`. In mijn header zit bijvoorbeeld de logo en naam van de website + een default homepagina link. In de main zit alle content van mijn pagina, zoals informatie over de website, pijlers en de knoppen ruilen/doneren. Ik denk dat deze twee landmark elementen de belangrijkste zijn binnen mijn homepagina om goed te kunnen navigeren.
 
 ## A11Y checklist
 
