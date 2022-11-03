@@ -46,4 +46,4 @@ Ik heb gebruik gemaakt van headings zoals h1, h2 en h3, dit is belangrijk voor s
 ## A11Y checklist
 
 ## Conclusie
-Ik heb naar de problemen gekeken van de Lighthouse audit, keyboard test, screenreader/interactive elements test en headings/landmarks test en de problemen hiervan opgelost. 
+Ik heb naar de problemen gekeken van de Lighthouse audit, keyboard test, screenreader/interactive elements test en headings/landmarks test en de problemen hiervan opgelost. Verder heb ik gekeken naar de A11Y checklist om mijn website te verbeteren.
