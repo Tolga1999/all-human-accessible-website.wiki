@@ -12,6 +12,32 @@ Ik heb 90% van alle feedback dat ik heb gekregen tot nu toe toegepast aan mijn w
 Verder heb ik nog dingen veranderd zoals het menu op een betere positie plaatsen, kleurenpalet veranderen voor accessibility, AAA contrast optie toevoegen en de locatie info veranderen van form.html naar donated.html en traded.html.
 
 _Hieronder een foto van de AAA contrast optie:_
+``` js
+let buttons = document.querySelectorAll('.ruilenDoneren')
+
+for (let i = 0; i < buttons.length; i++) {
+        // buttons
+        buttons[i].style.background = "#AAC789"
+        buttons[i].style.color = "#000000"
+    }
+```
+
+Ik heb ook gebruik gemaakt van de classlist functie op classes toe te voegen aan bestaande classes, Ik vind zelf dit een betere oplossing eerlijk gezegd. Zo maak je geen gebruik van de HTML style attribuut van elementen.
+
+_Hieronder een voorbeeld:_
+``` css
+/* class wordt toegevoegd aan .hoewerktHet met JS */
+.hoeWerktHetContrast{ 
+    border-top: #AAC789 solid 3px;
+}
+```
+
+``` js
+ // hoe werkt het border top
+    let borderTop = document.querySelector('.hoeWerktHet')
+    borderTop.classList.add("hoeWerktHetContrast") // dit is een class die toegevoegd wordt aan de class hoeWerktHet, de class bestaat al in css
+```
+
 
 <img src="https://user-images.githubusercontent.com/112855878/199838276-f2ea54ec-72ae-457d-a999-901cf033fdb2.png" width="20%">
 
