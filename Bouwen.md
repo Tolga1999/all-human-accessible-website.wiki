@@ -22,7 +22,7 @@ for (let i = 0; i < buttons.length; i++) {
     }
 ```
 
-Ik heb ook gebruik gemaakt van de classlist functie op classes toe te voegen aan bestaande classes, Ik vind zelf dit een betere oplossing eerlijk gezegd. Zo maak je geen gebruik van de HTML style attribuut van elementen.
+Ik heb ook gebruik gemaakt van de classlist functie om classes toe te voegen aan bestaande classes, Ik vind dit zelf een betere oplossing. Zo maak je geen gebruik van de HTML style attribuut van elementen en heb je geen inline CSS.
 
 _Hieronder een voorbeeld:_
 ``` css
