@@ -1,2 +1,2 @@
 # Ontwerpfase
-Ik heb voor de ontwerpfase geen nieuwe schetsen. Ik heb namelijk gewerkt aan mijn vorige user story van sprint 2, functionaliteit is niet veranderd. Ik heb merendeel gewerkt aan accessibility, nieuwe kleurenpalet, contrast functie en wat kleine content
+Ik heb voor de ontwerpfase geen nieuwe schetsen. Ik heb namelijk gewerkt aan mijn vorige user story van sprint 2, functionaliteit is niet veranderd. Ik heb merendeel gewerkt aan accessibility, nieuwe kleurenpalet, contrast functie en content geschreven.
